@@ -34,6 +34,14 @@
       "tracks": 1
     },
     {
+      "id": "art_EBR6oXtqOM",
+      "name": "Sheeno Mirin",
+      "aliases": [
+        "Sheeno Mirin"
+      ],
+      "tracks": 1
+    },
+    {
       "id": "art_FalWgEgiQ_",
       "name": "Jane Remover",
       "aliases": [
@@ -173,6 +181,26 @@
       "words": false,
       "voices": false,
       "added": "2026-10-21T19:42:35.000Z"
+    },
+    {
+      "id": "trk_9zxqOnEsAq",
+      "artist": "art_EBR6oXtqOM",
+      "title": "OSINT",
+      "length": 180,
+      "path": "tracks/9z/xq/trk_9zxqOnEsAq.xlrc",
+      "lang": "ja",
+      "langs": [
+        "ja",
+        "en"
+      ],
+      "lines": 63,
+      "translations": [
+        "en"
+      ],
+      "furigana": false,
+      "words": false,
+      "voices": true,
+      "added": "2026-12-03T23:42:35.270Z"
     },
     {
       "id": "trk_DHx-FZWcYd",
