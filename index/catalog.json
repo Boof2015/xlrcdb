@@ -42,6 +42,14 @@
       "tracks": 1
     },
     {
+      "id": "art_EjD-adqy0A",
+      "name": "Misery",
+      "aliases": [
+        "Misery"
+      ],
+      "tracks": 1
+    },
+    {
       "id": "art_FalWgEgiQ_",
       "name": "Jane Remover",
       "aliases": [
@@ -365,6 +373,23 @@
       "words": false,
       "voices": false,
       "added": "2026-08-07T04:43:37.000Z"
+    },
+    {
+      "id": "trk_VhCl_RvpoP",
+      "artist": "art_EjD-adqy0A",
+      "title": "I Can't Say No",
+      "length": 128,
+      "path": "tracks/Vh/Cl/trk_VhCl_RvpoP.xlrc",
+      "lang": "en",
+      "langs": [
+        "en"
+      ],
+      "lines": 43,
+      "translations": [],
+      "furigana": false,
+      "words": false,
+      "voices": false,
+      "added": "2026-12-08T23:10:02.122Z"
     },
     {
       "id": "trk_WIQIs4mXsY",
