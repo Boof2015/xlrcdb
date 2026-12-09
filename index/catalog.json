@@ -42,6 +42,14 @@
       "tracks": 1
     },
     {
+      "id": "art_ERE1hdon0Y",
+      "name": "DERP",
+      "aliases": [
+        "DERP"
+      ],
+      "tracks": 1
+    },
+    {
       "id": "art_EjD-adqy0A",
       "name": "Misery",
       "aliases": [
@@ -636,6 +644,23 @@
       "words": false,
       "voices": false,
       "added": "2026-06-01T22:40:12.000Z"
+    },
+    {
+      "id": "trk_x_DbLj6HFX",
+      "artist": "art_ERE1hdon0Y",
+      "title": "Let The Bass Drop (Meep)",
+      "length": 174,
+      "path": "tracks/x_/Db/trk_x_DbLj6HFX.xlrc",
+      "lang": "en",
+      "langs": [
+        "en"
+      ],
+      "lines": 53,
+      "translations": [],
+      "furigana": false,
+      "words": true,
+      "voices": false,
+      "added": "2026-12-09T04:24:44.769Z"
     },
     {
       "id": "trk_yRyY1C6V_U",
