@@ -5,9 +5,9 @@
     "tracks": 28,
     "runtimeSeconds": 6071,
     "lyricLines": 1469,
-    "timedSegments": 2528,
+    "timedSegments": 2787,
     "furiganaAnnotations": 457,
-    "tracksWithWordTiming": 6,
+    "tracksWithWordTiming": 7,
     "tracksWithFurigana": 6,
     "tracksWithTranslations": 13,
     "tracksByPrimaryLanguage": {
@@ -120,9 +120,9 @@
       "tracks": 1,
       "runtimeSeconds": 128,
       "lyricLines": 43,
-      "timedSegments": 0,
+      "timedSegments": 259,
       "furiganaAnnotations": 0,
-      "tracksWithWordTiming": 0,
+      "tracksWithWordTiming": 1,
       "tracksWithFurigana": 0,
       "tracksWithTranslations": 0,
       "tracksByPrimaryLanguage": {
