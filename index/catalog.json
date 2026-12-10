@@ -93,6 +93,14 @@
       "tracks": 1
     },
     {
+      "id": "art_UgMqwRnrYf",
+      "name": "lxao",
+      "aliases": [
+        "lxao"
+      ],
+      "tracks": 1
+    },
+    {
       "id": "art_XLr_qG2XPp",
       "name": "かめりあ",
       "latin": "Camellia",
@@ -225,6 +233,23 @@
       "words": false,
       "voices": true,
       "added": "2026-12-03T23:42:35.270Z"
+    },
+    {
+      "id": "trk_Bu44v8uz3j",
+      "artist": "art_UgMqwRnrYf",
+      "title": "You Insignificant",
+      "length": 157,
+      "path": "tracks/Bu/44/trk_Bu44v8uz3j.xlrc",
+      "lang": "en",
+      "langs": [
+        "en"
+      ],
+      "lines": 52,
+      "translations": [],
+      "furigana": false,
+      "words": true,
+      "voices": true,
+      "added": "2026-12-10T15:56:38.908Z"
     },
     {
       "id": "trk_DHx-FZWcYd",
