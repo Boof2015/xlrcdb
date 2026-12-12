@@ -168,6 +168,14 @@
       "tracks": 1
     },
     {
+      "id": "art_sigQ04O4Vc",
+      "name": "Jace June",
+      "aliases": [
+        "Jace June"
+      ],
+      "tracks": 1
+    },
+    {
       "id": "art_xKHwh6DguS",
       "name": "Hans Solo",
       "aliases": [
@@ -468,6 +476,23 @@
       "words": false,
       "voices": false,
       "added": "2026-11-14T01:32:26.600Z"
+    },
+    {
+      "id": "trk_eoeMS31wpT",
+      "artist": "art_sigQ04O4Vc",
+      "title": "Come Home",
+      "length": 168,
+      "path": "tracks/eo/eM/trk_eoeMS31wpT.xlrc",
+      "lang": "en",
+      "langs": [
+        "en"
+      ],
+      "lines": 58,
+      "translations": [],
+      "furigana": false,
+      "words": true,
+      "voices": false,
+      "added": "2026-12-12T13:09:31.171Z"
     },
     {
       "id": "trk_f7K6spu6WH",

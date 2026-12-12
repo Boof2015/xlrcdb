@@ -1,19 +1,19 @@
 {
   "version": 1,
   "totals": {
-    "artistCount": 21,
-    "tracks": 29,
-    "runtimeSeconds": 6228,
-    "lyricLines": 1521,
-    "timedSegments": 3082,
+    "artistCount": 22,
+    "tracks": 30,
+    "runtimeSeconds": 6396,
+    "lyricLines": 1579,
+    "timedSegments": 3323,
     "furiganaAnnotations": 457,
-    "tracksWithWordTiming": 8,
+    "tracksWithWordTiming": 9,
     "tracksWithFurigana": 6,
     "tracksWithTranslations": 13,
     "tracksByPrimaryLanguage": {
       "ja": 9,
       "pl": 4,
-      "en": 14,
+      "en": 15,
       "ru": 1,
       "id": 1
     },
@@ -327,6 +327,20 @@
       "translatedLinesByLanguage": {
         "en": 32
       }
+    },
+    "art_sigQ04O4Vc": {
+      "tracks": 1,
+      "runtimeSeconds": 168,
+      "lyricLines": 58,
+      "timedSegments": 241,
+      "furiganaAnnotations": 0,
+      "tracksWithWordTiming": 1,
+      "tracksWithFurigana": 0,
+      "tracksWithTranslations": 0,
+      "tracksByPrimaryLanguage": {
+        "en": 1
+      },
+      "translatedLinesByLanguage": {}
     },
     "art_xKHwh6DguS": {
       "tracks": 1,
