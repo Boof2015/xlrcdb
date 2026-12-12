@@ -3,7 +3,7 @@
   "totals": {
     "artistCount": 22,
     "tracks": 30,
-    "runtimeSeconds": 6396,
+    "runtimeSeconds": 6395,
     "lyricLines": 1579,
     "timedSegments": 3323,
     "furiganaAnnotations": 457,
@@ -104,7 +104,7 @@
     },
     "art_ERE1hdon0Y": {
       "tracks": 1,
-      "runtimeSeconds": 174,
+      "runtimeSeconds": 173,
       "lyricLines": 53,
       "timedSegments": 437,
       "furiganaAnnotations": 0,
