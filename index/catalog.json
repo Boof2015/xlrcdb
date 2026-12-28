@@ -34,6 +34,14 @@
       "tracks": 1
     },
     {
+      "id": "art_DdK9xQQFz9",
+      "name": "xlrcdb-bot",
+      "aliases": [
+        "xlrcdb-bot"
+      ],
+      "tracks": 1
+    },
+    {
       "id": "art_EBR6oXtqOM",
       "name": "Sheeno Mirin",
       "aliases": [
@@ -378,6 +386,28 @@
       "words": false,
       "voices": false,
       "added": "2026-07-27T22:39:29.000Z"
+    },
+    {
+      "id": "trk_LZresxZASW",
+      "artist": "art_DdK9xQQFz9",
+      "title": "XLRCDB Test File",
+      "length": 42,
+      "path": "tracks/LZ/re/trk_LZresxZASW.xlrc",
+      "lang": "en",
+      "langs": [
+        "en",
+        "ja",
+        "de"
+      ],
+      "lines": 1,
+      "translations": [
+        "de",
+        "ja"
+      ],
+      "furigana": false,
+      "words": false,
+      "voices": false,
+      "added": "2026-12-28T18:44:29.728Z"
     },
     {
       "id": "trk_S53hPOiBl6",
