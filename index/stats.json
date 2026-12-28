@@ -21,7 +21,8 @@
       "en": 451,
       "ja-latn": 224,
       "ja": 1,
-      "de": 1
+      "de": 1,
+      "ko": 1
     }
   },
   "artists": {
@@ -102,7 +103,8 @@
       },
       "translatedLinesByLanguage": {
         "ja": 1,
-        "de": 1
+        "de": 1,
+        "ko": 1
       }
     },
     "art_EBR6oXtqOM": {

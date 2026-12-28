@@ -397,12 +397,14 @@
       "langs": [
         "en",
         "ja",
-        "de"
+        "de",
+        "ko"
       ],
       "lines": 1,
       "translations": [
         "de",
-        "ja"
+        "ja",
+        "ko"
       ],
       "furigana": false,
       "words": false,
